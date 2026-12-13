@@ -7,7 +7,6 @@ I am a software engineer focused on building reliable applications for manufactu
 Based in Kolar, Karnataka, India · Open to software engineering opportunities
 
 [![GitHub](https://img.shields.io/badge/GitHub-PRAVEEN--KUMAR--L-181717?style=for-the-badge&logo=github)](https://github.com/PRAVEEN-KUMAR-L)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
 
 ## About
 
