@@ -1,32 +1,69 @@
-# Hi, I'm Praveen Kumar L 👋
+# Hi, I'm Praveen Kumar L
 
-**Software Developer**
+**Software Developer Apprentice | MES | C# | Grafana | Java | Spring Boot**
 
-I build practical software with Java and Spring, JavaScript and web technologies, and Python for data and machine learning projects.
+I am a software engineer focused on building reliable applications for manufacturing, enterprise systems, and the web. I currently work with C# and Grafana on Manufacturing Execution Systems at Alcon Laboratories.
 
-## 🚀 Featured Projects
+Based in Kolar, Karnataka, India · Open to software engineering opportunities
 
-- [SpringOauth](https://github.com/PRAVEEN-KUMAR-L/SpringOauth) - Java project exploring OAuth and Spring security concepts.
-- [Apache_Unomi](https://github.com/PRAVEEN-KUMAR-L/Apache_Unomi) - JavaScript-based project with HTML interface work.
-- [Plant_disease_detection](https://github.com/PRAVEEN-KUMAR-L/Plant_disease_detection) - Python and Jupyter Notebook project for plant disease detection.
-- [java_p1](https://github.com/PRAVEEN-KUMAR-L/java_p1) - Java practice project covering core programming concepts.
+[![GitHub](https://img.shields.io/badge/GitHub-PRAVEEN--KUMAR--L-181717?style=for-the-badge&logo=github)](https://github.com/PRAVEEN-KUMAR-L)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/)
 
-## 🛠️ Technologies
+## About
 
+- Software Developer Apprentice at **Alcon Laboratories (India) Pvt. Ltd.**, developing Manufacturing Execution Systems with C# and Grafana.
+- Previous full-stack intern at **Techcanopy Software Labs**, working on web applications and secure authentication.
+- Information Science graduate from **Vidyavardhaka College of Engineering**, CGPA **8.91**.
+- Interested in application security, observability, manufacturing software, and practical full-stack engineering.
+
+## Experience
+
+**Software Developer Apprentice** · Alcon Laboratories (India) Pvt. Ltd. · Jun 2026 - Present
+
+- Develop software for Manufacturing Execution Systems using C#.
+- Use Grafana for system observability and monitoring.
+
+**Software Engineering Intern** · Techcanopy Software Labs · Nov 2025 - Apr 2026
+
+- Built and maintained full-stack web applications.
+- Implemented Single Sign-On with Google OAuth and the PKCE authorization flow.
+
+## Featured Projects
+
+| Project | Highlights | Stack |
+|---|---|---|
+| [Plant Disease Detection](https://github.com/PRAVEEN-KUMAR-L/Plant_disease_detection) | Prototype that identifies plant diseases from leaf images and suggests remedies for farmers. | Python, TensorFlow, HTML, CSS |
+| [Spring OAuth](https://github.com/PRAVEEN-KUMAR-L/SpringOauth) | OAuth and Spring security implementation for secure application authentication. | Java, Spring |
+| [Full Stack EMS](https://github.com/PRAVEEN-KUMAR-L/FullStack-EMS) | Full-stack employee management system with deployed web interface and server. | JavaScript, HTML, CSS |
+
+## Technical Skills
+
+**Languages**
+
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=csharp&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat&logo=spring&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-## 🌱 Currently
+**Frameworks and Tools**
 
-- Strengthening full-stack development skills
-- Building secure, maintainable Java and Spring applications
-- Improving project documentation and test coverage
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat&logo=hibernate&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## 🤝 Let's Connect
+## Education & Community
 
-Open to learning opportunities, collaboration, and entry-level software development roles.
+- **B.E. in Information Science** · Vidyavardhaka College of Engineering · CGPA 8.91 · 2026
+- Core Member, **V-CODE Club**, Department of ISE · 2025-2026
+- Student Volunteer and Member, **Open Source Lab**, VVCE · 2022-2026
+- Member, **IEEE, VVCE** · 2023
 
-[![GitHub](https://img.shields.io/badge/GitHub-PRAVEEN--KUMAR--L-181717?style=flat&logo=github)](https://github.com/PRAVEEN-KUMAR-L)
+## Certifications
+
+Google Cloud Career Launchpad · Google Cloud Platform · Python (HackerRank) · HTML Basics (Coursera) · BYOR (Build Your Own Robot)
