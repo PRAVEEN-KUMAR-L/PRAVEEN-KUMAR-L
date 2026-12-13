@@ -1,6 +1,6 @@
 # Hi, I'm Praveen Kumar L 👋
 
-**Software Developer** based in Kolar, Karnataka, India.
+**Software Developer**
 
 I build practical software with Java and Spring, JavaScript and web technologies, and Python for data and machine learning projects.
 
